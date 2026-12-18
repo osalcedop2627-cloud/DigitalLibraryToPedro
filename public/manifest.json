@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Retro Shelf — Estantería Virtual",
+  "short_name": "RetroShelf",
+  "description": "Tu estantería virtual retro para coleccionar, organizar y reseñar videojuegos, series y películas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#333331",
+  "background_color": "#333331",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

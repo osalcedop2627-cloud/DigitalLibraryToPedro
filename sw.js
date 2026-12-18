@@ -1,4 +1,4 @@
-const CACHE_NAME = 'retro-shelf-v13';
+const CACHE_NAME = 'retro-shelf-v14';
 
 const PRECACHE_ASSETS = [
   './',
